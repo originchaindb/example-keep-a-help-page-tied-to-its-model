@@ -1,0 +1,18 @@
+[
+  [
+    {
+      "id": "A",
+      "model": "K2"
+    },
+    {
+      "id": "B",
+      "model": "K3"
+    }
+  ],
+  [
+    {
+      "id": "A",
+      "body": "reset the clock"
+    }
+  ]
+]
