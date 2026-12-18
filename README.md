@@ -1,6 +1,6 @@
 # Keep a help page tied to its model
 
-**Home appliance support** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3306) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#keep-a-help-page-tied-to-its-model)
+**Home appliance support** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3306)
 
 **Which reset instructions belong to my clock?** Two kitchen timers have almost identical controls. Sending someone to the wrong manual wastes time even if the page mentions the right action.
 
